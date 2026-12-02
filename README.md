@@ -1,0 +1,1 @@
+# Quadratic_Vertex_Lab
